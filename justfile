@@ -12,3 +12,8 @@ test:
     uv run pytest -q
 
 check: lint test
+
+fmt:
+    uv run ruff format .
+    uv run ruff check --fix .
+    uvx --with mdformat-tables mdformat docs/
